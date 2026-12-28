@@ -1,5 +1,7 @@
 <div align="center">
 
+![Arl-1: From-Scratch Chessformer Neural Chess Engine by PayTrizz Research](https://raw.githubusercontent.com/Paytrizz-Research/Arl-1/main/assets/arl1_banner.png)
+
 # PayTrizz Research
 
 **Independent AI research: built lean, benchmarked honestly, released in the open.**
@@ -40,6 +42,8 @@ Trained from scratch on **20.54M** high-quality Lichess/Stockfish positions (1 e
 | **Base Model (`0-Search`)** | `1` | `45%` vs SF 2200 · `30%` vs SF 2000 | **`~2,009`** |
 | **Python Batched GPU MCTS** | `400` | `10-0` vs SF 2200 & 2400 · `85%` vs SF 2600 · **`55%` vs SF 2800** · **`95%` vs `Maia3-79M 2600`** | **`~2,868`** |
 | **Native Rust Batched MCTS** | `1,200` | **`70%` unbeaten (`4W-6D-0L`) vs SF 2800** · **`40%` (`1W-6D-3L`) vs SF 3000** | **`~2,938`** |
+
+![Arl-1 Elo Scaling and Stockfish 19 / Maia3-79M Official Match Benchmarks](https://raw.githubusercontent.com/Paytrizz-Research/Arl-1/main/assets/arl1_benchmarks.png)
 
 ### Next Up: `Arl-2`
 Next-generation **Chessformer v2** with Multi-PV soft policy targets, ~7M Lichess Tactical Puzzles, auxiliary centipawn head, and high-depth annealing (`depth ≥ 26`), targeting **`2,300–2,550+ Elo` pure `0-search`** and **`3,100+ Elo` with Rust MCTS**.
