@@ -37,6 +37,7 @@
 |---|---|---|---|
 | **`Arl-2`** | Game AI / Adaptive Looped Chessformer (`41.62M`) + Rust Hybrid MCTS v2.2 | From-scratch 24-ch tactical engine trained on 200.2M positions with CUDA Graph & Syzygy 3-4-5 | [GitHub](https://github.com/Paytrizz-Research/Arl-2) · [Hugging Face](https://huggingface.co/PaytrizzResearch/Arl-2) · [Lichess BOT](https://lichess.org/@/Arl2Pro) |
 | **`Arl-1`** | Game AI / Chessformer (`Mini 5.84M` · `Base 14.00M` · `Pro 25.78M`) + Rust MCTS | First-generation from-scratch Chessformer family with 350 open benchmark PGNs | [GitHub](https://github.com/Paytrizz-Research/Arl-1) · [Hugging Face](https://huggingface.co/PaytrizzResearch/Arl-1) · [Lichess BOT](https://lichess.org/@/Paytrizz) |
+| **`Noe-1`** | Conversational LLM / `Qwen3.5-2B` LoRA + Self-Distillation (GGUF) | Compact 2B Indonesian & English assistant (`Q4_K_M`, `Q8_0`, optional vision `mmproj`) | [Hugging Face](https://huggingface.co/PaytrizzResearch/Noe-1) |
 
 ---
 
